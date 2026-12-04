@@ -12,6 +12,21 @@ Built using entirely fictional synthetic data.
 This project is a training environment, not a production
 clinical system or validated GxP implementation.
 
+## Technical Documentation Portfolio
+
+This repository includes a **[PDF Technical Documentation Portfolio](docs/pdf/README.md)** with 11 downloadable, formatted PDF samples and an **[editable Markdown documentation library](docs/README.md)**. The materials demonstrate technical writing alongside the operational SQL and dashboard work.
+
+| Documentation collection | Open documents | What it demonstrates |
+|---|---|---|
+| **PDF portfolio** | [Browse all 11 PDFs](docs/pdf/README.md) | Recruiter-ready technical writing samples |
+| **Standard operating procedure** | [SOP-001: Clinical Data Reconciliation](docs/pdf/SOP-001-clinical-reconciliation.pdf) | Process governance, scope, responsibilities, exceptions and evidence |
+| **Work instructions** | [WI-001: Execute Reconciliation](docs/pdf/WI-001-execute-reconciliation.pdf) · [WI-002: Investigate and Preview](docs/pdf/WI-002-discrepancy-preview.pdf) | Reproducible SQL procedures and training-only correction controls |
+| **Validation documents** | [VAL-001: Test Protocol](docs/pdf/VAL-001-test-protocol.pdf) · [VAL-002: Validation Summary](docs/pdf/VAL-002-validation-summary.pdf) | Acceptance criteria, evidence expectations and observed simulation results |
+| **Diátaxis documentation** | [Tutorial](docs/tutorials/first-reconciliation.md) · [How-to](docs/how-to/investigate-discrepancy.md) · [Reference](docs/reference/data-dictionary.md) · [Explanation](docs/explanation/validation-boundaries.md) | Reader-centred learning, task guidance, factual lookup and design rationale |
+| **Standards and conventions** | [Applicability register](docs/reference/standards-applicability.md) · [Authoring conventions](docs/reference/documentation-conventions.md) | Canonical-style documentation, Diátaxis, quality and regulatory context |
+
+The PDFs are portfolio deliverables; Markdown files are the editable documentation sources. All procedures, reviewer decisions and validation outputs relate to a **fictional training lab**. They are **not** approved GxP procedures, regulated validation records, or evidence of ISO certification.
+
 ## Technology Stack
 
 - Ubuntu 26.04.1 / WSL2
@@ -21,7 +36,7 @@ clinical system or validated GxP implementation.
 - Docker
 - Metabase Open Source
 - Bash
-- Git and GitHub (publication preparation)
+- Git and GitHub (version control and published documentation)
 
 ## Project Architecture
 
@@ -204,9 +219,18 @@ It is not a persistent historical audit trail.
 ├── setup.sh
 ├── data/
 ├── docs/
+│   ├── README.md                 # Technical documentation entry point
 │   ├── ARCHITECTURE.md
 │   ├── DISCREPANCY_MANAGEMENT_WORK_INSTRUCTION.md
-│   └── METABASE_DASHBOARD_PLAN.md
+│   ├── METABASE_DASHBOARD_PLAN.md
+│   ├── controlled-documents/    # SOP-001, WI-001, WI-002
+│   ├── tutorials/               # Diátaxis: learn
+│   ├── how-to/                  # Diátaxis: complete tasks
+│   ├── reference/               # Diátaxis: look up facts
+│   ├── explanation/             # Diátaxis: understand decisions
+│   ├── validation/              # VAL-001, VAL-002
+│   ├── pdf/                     # 11 PDF portfolio samples + index
+│   └── screenshots/             # Four Metabase evidence images
 ├── sql/
 │   ├── 01_clinical.sql
 │   ├── 02_edc.sql
@@ -331,9 +355,11 @@ Metabase dashboard or saved visualizations.
 
 ## Supporting Documentation
 
-- docs/ARCHITECTURE.md — Database architecture and data lineage
-- docs/DISCREPANCY_MANAGEMENT_WORK_INSTRUCTION.md — Investigation workflow
-- docs/METABASE_DASHBOARD_PLAN.md — Implemented dashboard and reporting details
+- [Documentation home](docs/README.md) — Controlled documents and Diátaxis navigation
+- [PDF technical documentation portfolio](docs/pdf/README.md) — 11 formatted, link-checked PDF samples
+- [Architecture](docs/ARCHITECTURE.md) — Database architecture and data lineage
+- [Discrepancy management](docs/DISCREPANCY_MANAGEMENT_WORK_INSTRUCTION.md) — Investigation workflow
+- [Metabase dashboard documentation](docs/METABASE_DASHBOARD_PLAN.md) — Implemented dashboard and reporting details
 
 ## Technical Skills Demonstrated
 
@@ -349,6 +375,8 @@ Metabase dashboard or saved visualizations.
 - Docker-based application deployment
 - Python dataset consistency testing
 - Bash scripting and Linux command-line operations
+- SOP and work instruction authoring, document-control concepts, and Diátaxis information architecture
+- Validation test protocols, retrospective summaries, and PDF technical documentation
 - Technical documentation and reproducible SQL workflows
 
 ## Project Limitations
@@ -372,14 +400,13 @@ All original source snapshots retain their baseline values.
 
 ## Future Development
 
-- Capture dashboard screenshots and SQL test evidence
+- Expand structured SQL test execution evidence and traceable validation logs
 - Expand identity and access management testing
 - Implement additional PostgreSQL role-based access controls
 - Develop persistent simulated audit-event records
 - Introduce automated source snapshot refresh workflows
 - Expand automated integration and regression testing
 - Improve Docker and Metabase deployment reproducibility
-- Publish the documented project to GitHub
 
 ## Disclaimer
 
